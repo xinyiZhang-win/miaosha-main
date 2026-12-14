@@ -1,0 +1,8 @@
+com\damai\dto\EsDataCreateDto.class
+com\damai\dto\EsGeoPointSortDto.class
+com\damai\conf\BusinessEsAutoConfig.class
+com\damai\dto\EsGeoPointDto.class
+com\damai\util\BusinessEsHandle.class
+com\damai\dto\EsDataQueryDto.class
+com\damai\dto\EsDocumentMappingDto.class
+com\damai\conf\BusinessEsProperties.class

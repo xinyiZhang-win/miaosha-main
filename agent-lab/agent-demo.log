@@ -1,0 +1,12 @@
+INFO:     127.0.0.1:64736 - "POST /agent/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64741 - "POST /agent/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64745 - "POST /agent/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64747 - "POST /agent/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56971 - "POST /agent/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61290 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61290 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49992 - "POST /agent/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56351 - "POST /agent/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56356 - "POST /agent/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56362 - "POST /agent/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56364 - "POST /agent/chat HTTP/1.1" 200 OK
